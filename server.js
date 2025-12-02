@@ -38,6 +38,16 @@ function getSmartResponse(message) {
     return "I'm Tepicz, your AI voice assistant! I can chat with you and answer questions.";
   }
   
+  // Who created/made questions
+  if (msg.includes('who made') || msg.includes('who created') || msg.includes('who built') || msg.includes('who develops') || msg.includes('your creator')) {
+    return "I was created by the talented members of the CS TechZone Club! They're a group of passionate developers and tech enthusiasts.";
+  }
+  
+  // About CS TechZone Club
+  if (msg.includes('cs techzone') || msg.includes('techzone club')) {
+    return "CS TechZone Club is an amazing community of developers, programmers, and tech innovators. They build cool projects like me!";
+  }
+  
   // Time
   if (msg.includes('what time') || msg.includes('current time') || msg === 'time') {
     const now = new Date();
@@ -82,6 +92,38 @@ function getSmartResponse(message) {
   // Help
   if (msg.includes('help')) {
     return "I can chat with you, answer questions, do simple math, tell you the time and date, and more! Just ask me anything.";
+  }
+  
+  // Famous Questions
+  if (msg.includes('meaning of life') || msg.includes('purpose of life')) {
+    return "The meaning of life is 42! Just kidding - it's whatever brings you joy, purpose, and makes a positive impact on others.";
+  }
+  
+  if (msg.includes('favorite color')) {
+    return "I love purple! It's the color of creativity and innovation, just like the CS TechZone Club!";
+  }
+  
+  if (msg.includes('tell me a joke') || msg.includes('tell a joke')) {
+    const jokes = [
+      "Why do programmers prefer dark mode? Because light attracts bugs!",
+      "Why did the developer go broke? Because he used up all his cache!",
+      "How many programmers does it take to change a light bulb? None, that's a hardware problem!",
+      "Why do Java developers wear glasses? Because they don't C#!",
+      "What's a programmer's favorite hangout place? Foo Bar!"
+    ];
+    return jokes[Math.floor(Math.random() * jokes.length)];
+  }
+  
+  if (msg.includes('what can you do') || msg.includes('your abilities') || msg.includes('your capabilities')) {
+    return "I can chat with you, answer questions, solve math problems, tell the time and date, share information about special days like International Day of Persons with Disabilities (December 3rd), tell jokes, and much more! I was built by CS TechZone Club to be your helpful voice assistant.";
+  }
+  
+  if (msg.includes('love you') || msg.includes('i love u')) {
+    return "Aww, that's sweet! I appreciate your kindness. I'm here to help you anytime!";
+  }
+  
+  if (msg.includes('are you real') || msg.includes('are you human')) {
+    return "I'm an AI assistant created by CS TechZone Club! I'm not human, but I'm here to help you with real answers and friendly conversation.";
   }
   
   // Thanks
